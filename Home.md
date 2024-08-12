@@ -1,6 +1,6 @@
 # Mathiveendhan P - AI&DS (73772126128)   
 
-output will be shown on wiki page ([click here](https://github.com/Mathiveendhan/PPDA-Assignment1/wiki/))
+output will be shown on wiki page ([click here](https://github.com/Mathiveendhan/PPDA-Assignment1/wiki))
 
 ## 1. Library Management System
 
